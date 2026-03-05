@@ -10,7 +10,7 @@ My work and interests sit around power electronics, clean energy systems, and pr
 - Technical writing and research development (IEEE-style structure, clarity, and evidence)
 
 ## Current work
-- Final-year project: Fuzzy-logic-based differential protection for a 22 MVA power transformer (MATLAB/Simulink + Simscape Electrical)
+- Power Transmission project: Fuzzy-logic-based differential protection for a 22 MVA power transformer (MATLAB/Simulink + Simscape Electrical)
 - Building consistent public documentation of my learning and projects on GitHub
 
 ## What I’m learning now
